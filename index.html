@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Portfolio of Allan Binoy Issac, Robotics postgraduate student at The University of Manchester, featuring robotics, radar imaging, digital signal processing and embedded systems projects." />
+  <meta name="author" content="Allan Binoy Issac" />
+  <meta property="og:title" content="Allan Binoy Issac | Robotics Portfolio" />
+  <meta property="og:description" content="Robotics, computer vision, control, DSP and embedded systems portfolio." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/projects/robotics/robotic-rover-platform.jpg" />
+  <title>Allan Binoy Issac | Robotics Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Allan Binoy Issac home">
+        <span class="brand-mark">AI</span>
+        <span class="brand-text">Allan Binoy Issac</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#documents">Documents</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section-pad">
+      <div class="hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Robotics • Computer Vision • Control • Embedded Systems</p>
+          <h1>Building practical robotic and sensing systems that connect perception, control and real-world hardware.</h1>
+          <p class="hero-intro">I am an MSc Robotics student at The University of Manchester with project experience across autonomous mobile robots, RGB-D perception, near-field radar imaging, DSP audio processing and embedded control.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">View projects</a>
+            <a class="button secondary" href="assets/documents/Allan_Binoy_Issac_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+          </div>
+          <div class="quick-links" aria-label="External links">
+            <a href="https://github.com/allanbissac" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://uk.linkedin.com/in/allan-binoy-issac" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="mailto:allanbinoyissac@gmail.com">Email</a>
+          </div>
+        </div>
+        <div class="hero-visual reveal" aria-label="Featured robotics project image">
+          <img src="assets/images/projects/robotics/robotic-rover-platform.jpg" alt="Leo Rover based robot with manipulator in a lab arena" />
+          <div class="floating-card">
+            <span class="metric">4</span>
+            <span>featured engineering projects</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section-pad about-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">About</p>
+        <h2>Objective and research interests</h2>
+      </div>
+      <div class="about-grid">
+        <article class="card large reveal">
+          <p>My objective is to develop reliable robotic and sensing systems that can move beyond isolated algorithms and work as integrated hardware-software platforms. I am especially interested in computer vision for robotics, RGB-D sensing, autonomous mobile robots, feedback control and embedded implementation.</p>
+          <p>My projects have involved perception pipelines for mobile manipulation, firmware and signal generation for radar imaging, DSP algorithms on embedded audio hardware, and PID control for a line-following buggy. This portfolio presents the technical goals, my individual contributions, project evidence and supporting documentation for selected work.</p>
+        </article>
+        <aside class="info-panel reveal">
+          <h3>Currently focused on</h3>
+          <ul class="check-list">
+            <li>ROS 2 based robotic system integration</li>
+            <li>Real-time computer vision and 3D perception</li>
+            <li>Control systems and embedded implementation</li>
+            <li>Signal processing for sensing applications</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="skills" class="section-pad skills-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Technical toolkit</p>
+        <h2>Skills and technologies</h2>
+      </div>
+      <div class="skill-grid">
+        <article class="skill-card reveal">
+          <h3>Robotics & perception</h3>
+          <p>ROS 2, RGB-D cameras, Intel RealSense, OpenCV, object detection, 3D centroid estimation, mobile manipulation.</p>
+        </article>
+        <article class="skill-card reveal">
+          <h3>Control & simulation</h3>
+          <p>PID control, feedback systems, Simulink, motor control, actuator testing, system modelling and debugging.</p>
+        </article>
+        <article class="skill-card reveal">
+          <h3>Embedded & firmware</h3>
+          <p>C, C++, Python, MATLAB, microcontrollers, sensor arrays, PCB-oriented prototyping and hardware interfaces.</p>
+        </article>
+        <article class="skill-card reveal">
+          <h3>Signal processing</h3>
+          <p>DSP algorithms, audio processing, radar signal generation, data acquisition, filtering and technical reporting.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section-pad projects-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Selected work</p>
+        <h2>Projects</h2>
+        <p class="section-note">Each project includes the goal, my contribution, supporting images and links to reports or repositories where available.</p>
+      </div>
+
+      <article class="project feature-project reveal" id="robotics-project">
+        <div class="project-text">
+          <span class="project-index">01</span>
+          <h3>Autonomous robotic platform for object detection and retrieval</h3>
+          <p class="project-summary">A Leo Rover based autonomous mobile manipulation system designed to detect coloured objects, navigate towards them, grasp them and place them into colour-matched bins.</p>
+          <div class="project-columns">
+            <div>
+              <h4>Goal</h4>
+              <p>Integrate perception, navigation and manipulation into a complete indoor robotics demonstration, using RGB-D sensing to support object detection and manipulation.</p>
+            </div>
+            <div>
+              <h4>My contribution</h4>
+              <p>Worked on the computer vision and perception side of the system, including coloured object detection, RGB-D processing, 3D centroid estimation and integration with the wider ROS 2 software pipeline.</p>
+            </div>
+          </div>
+          <div class="tag-row">
+            <span>ROS 2</span><span>Python</span><span>OpenCV</span><span>RealSense D435</span><span>3D perception</span><span>Mobile manipulation</span>
+          </div>
+          <div class="project-actions">
+            <a class="button primary small" href="https://github.com/allanbissac/V.I.S.O.R." target="_blank" rel="noopener">GitHub repository</a>
+            <a class="button secondary small" href="assets/documents/Autonomous_Robotic_Platform_Final_Design_Review.pdf" target="_blank" rel="noopener">Design review</a>
+          </div>
+        </div>
+        <div class="project-media">
+          <button class="media-card" data-full="assets/images/projects/robotics/robotic-rover-platform.jpg" type="button">
+            <img src="assets/images/projects/robotics/robotic-rover-platform.jpg" alt="Leo Rover robotic platform with arm and camera in testing arena" />
+            <span>Integrated robot platform</span>
+          </button>
+          <button class="media-card" data-full="assets/images/projects/robotics/vision-detection-output.jpg" type="button">
+            <img src="assets/images/projects/robotics/vision-detection-output.jpg" alt="Computer vision output showing coloured cubes and object labels" />
+            <span>Vision detection output</span>
+          </button>
+        </div>
+        <div class="video-panel">
+          <h4>Video demonstration</h4>
+          <div class="video-frame">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/rEPwbM8i3BM?si=bHnhlK5fVdNZMeno" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+      </article>
+
+      <article class="project reveal" id="radar-project">
+        <div class="project-text">
+          <span class="project-index">02</span>
+          <h3>Biomedical Radar Device for Soft-tissue Imaging Research</h3>
+          <p class="project-summary">A near-field radar imaging research tool for investigating soft-tissue imaging using an RF front-end, antenna system, mechatronic rig and signal-generation-and-processing platform.</p>
+          <div class="project-columns">
+            <div>
+              <h4>Goal</h4>
+              <p>Develop a laboratory research platform that can support radar-based soft-tissue imaging experiments and reduce reliance on bulky instrumentation by exploring a custom SGAP platform.</p>
+            </div>
+            <div>
+              <h4>My contribution</h4>
+              <p>Contributed to the SGAP firmware and software work, including frequency synthesiser programming for microwave signal generation and driver code for communication with the mechatronic rig.</p>
+            </div>
+          </div>
+          <div class="tag-row">
+            <span>Radar imaging</span><span>DSP</span><span>Firmware</span><span>PLL</span><span>Mechatronics</span><span>Soft-tissue imaging</span>
+          </div>
+          <div class="project-actions">
+            <a class="button primary small" href="https://github.com/UOM-MEng-Team-5" target="_blank" rel="noopener">GitHub organisation</a>
+            <a class="button secondary small" href="assets/documents/Biomedical_Radar_Device_Team_5_Final_Report.pdf" target="_blank" rel="noopener">Final report</a>
+          </div>
+        </div>
+        <div class="project-media">
+          <button class="media-card" data-full="assets/images/projects/radar/biomedical-radar-lab-rig.jpg" type="button">
+            <img src="assets/images/projects/radar/biomedical-radar-lab-rig.jpg" alt="Biomedical radar imaging laboratory rig with mechatronic frame and RF test equipment" />
+            <span>Laboratory imaging rig</span>
+          </button>
+          <button class="media-card" data-full="assets/images/projects/radar/radar-rf-front-end-prototype.jpg" type="button">
+            <img src="assets/images/projects/radar/radar-rf-front-end-prototype.jpg" alt="RF front-end and signal generation prototype for radar imaging" />
+            <span>RF and SGAP prototype</span>
+          </button>
+        </div>
+      </article>
+
+      <article class="project reveal" id="dsp-project">
+        <div class="project-text">
+          <span class="project-index">03</span>
+          <h3>DSP-based musical reverb algorithms using Blackfin devices</h3>
+          <p class="project-summary">An audio DSP project implementing reverberation algorithms for offline WAV processing and real-time processing on an ADSP-BF706 evaluation board.</p>
+          <div class="project-columns">
+            <div>
+              <h4>Goal</h4>
+              <p>Design and implement a reverberation algorithm that simulates acoustic reflections using digital filtering, while allowing users to adjust parameters for different audio effects.</p>
+            </div>
+            <div>
+              <h4>My contribution</h4>
+              <p>Developed a GUI for WAV input/output and parameter selection, implemented the reverberation algorithm offline, and implemented equivalent real-time processing on Blackfin hardware.</p>
+            </div>
+          </div>
+          <div class="tag-row">
+            <span>DSP</span><span>Audio processing</span><span>Blackfin</span><span>Filtering</span><span>Embedded C</span><span>GUI</span>
+          </div>
+        </div>
+        <div class="project-media">
+          <button class="media-card" data-full="assets/images/projects/dsp/blackfin-reverb-hardware.jpg" type="button">
+            <img src="assets/images/projects/dsp/blackfin-reverb-hardware.jpg" alt="Headphones, development laptop and Blackfin evaluation board used for DSP reverb testing" />
+            <span>Hardware test setup</span>
+          </button>
+          <button class="media-card" data-full="assets/images/projects/dsp/reverb-dsp-development-detail.jpg" type="button">
+            <img src="assets/images/projects/dsp/reverb-dsp-development-detail.jpg" alt="Detailed view of DSP development setup with code and evaluation board" />
+            <span>DSP development detail</span>
+          </button>
+        </div>
+      </article>
+
+      <article class="project reveal" id="embedded-project">
+        <div class="project-text">
+          <span class="project-index">04</span>
+          <h3>Embedded Systems Project</h3>
+          <p class="project-summary">A team project to develop an autonomous line-sensing buggy using an optical sensor array, embedded control and motor actuation.</p>
+          <div class="project-columns">
+            <div>
+              <h4>Goal</h4>
+              <p>Build a buggy capable of following a line autonomously by detecting the line position and adjusting motor outputs using feedback control.</p>
+            </div>
+            <div>
+              <h4>My contribution</h4>
+              <p>Developed the PID control approach for line following, contributed to the sensor array PCB design and supported motor characterisation and system testing.</p>
+            </div>
+          </div>
+          <div class="tag-row">
+            <span>Embedded systems</span><span>PID control</span><span>PCB design</span><span>Optical sensors</span><span>Motor control</span><span>Simulink</span>
+          </div>
+        </div>
+        <div class="project-media triple">
+          <button class="media-card" data-full="assets/images/projects/embedded/line-following-buggy.jpg" type="button">
+            <img src="assets/images/projects/embedded/line-following-buggy.jpg" alt="Autonomous line-following buggy prototype on a lab bench" />
+            <span>Buggy prototype</span>
+          </button>
+          <button class="media-card" data-full="assets/images/projects/embedded/sensor-array-pcb.jpg" type="button">
+            <img src="assets/images/projects/embedded/sensor-array-pcb.jpg" alt="Optical sensor array PCB for line detection" />
+            <span>Sensor array PCB</span>
+          </button>
+          <button class="media-card" data-full="assets/images/projects/embedded/line-following-controller-simulink.jpg" type="button">
+            <img src="assets/images/projects/embedded/line-following-controller-simulink.jpg" alt="Line-following controller block diagram in Simulink" />
+            <span>Controller model</span>
+          </button>
+        </div>
+      </article>
+    </section>
+
+    <section id="documents" class="section-pad documents-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Evidence</p>
+        <h2>Documents and links</h2>
+      </div>
+      <div class="document-grid">
+        <a class="doc-card reveal" href="assets/documents/Allan_Binoy_Issac_CV.pdf" target="_blank" rel="noopener">
+          <span>CV</span>
+          <strong>Allan Binoy Issac CV</strong>
+          <small>Education, experience, projects and skills.</small>
+        </a>
+        <a class="doc-card reveal" href="assets/documents/Autonomous_Robotic_Platform_Final_Design_Review.pdf" target="_blank" rel="noopener">
+          <span>Report</span>
+          <strong>Robotic Systems Design Review</strong>
+          <small>System design, software architecture and verification planning.</small>
+        </a>
+        <a class="doc-card reveal" href="assets/documents/Biomedical_Radar_Device_Team_5_Final_Report.pdf" target="_blank" rel="noopener">
+          <span>Report</span>
+          <strong>Biomedical Radar Final Report</strong>
+          <small>Near-field radar imaging system design and testing.</small>
+        </a>
+        <a class="doc-card reveal" href="https://github.com/allanbissac" target="_blank" rel="noopener">
+          <span>Code</span>
+          <strong>GitHub profile</strong>
+          <small>Repositories, coursework and engineering projects.</small>
+        </a>
+      </div>
+    </section>
+
+    <section id="contact" class="section-pad contact-section">
+      <div class="contact-card reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Interested in robotics, embedded systems or sensing projects?</h2>
+        <p>I am open to opportunities where I can apply robotics, computer vision, control, embedded systems and signal processing to practical engineering challenges.</p>
+        <div class="contact-actions">
+          <a class="button primary" href="mailto:allanbinoyissac@gmail.com">Email me</a>
+          <a class="button secondary" href="https://uk.linkedin.com/in/allan-binoy-issac" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Allan Binoy Issac. Built with HTML, CSS and JavaScript for GitHub Pages.</p>
+    <a href="#top">Back to top</a>
+  </footer>
+
+  <div class="lightbox" aria-hidden="true" role="dialog" aria-label="Image preview">
+    <button class="lightbox-close" type="button" aria-label="Close image preview">×</button>
+    <img src="" alt="" />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
